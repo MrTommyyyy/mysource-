@@ -1,0 +1,17 @@
+{
+  "name": "My Source",
+  "identifier": "com.mysource.apps",
+  "apps": [
+    {
+      "name": "TikTok",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "MrTommyyyy",
+      "version": "1.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/MrTommyyyy/mysource-/releases/download/v1/app.ipa",
+      "localizedDescription": "TikTok",
+      "iconURL": "https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg",
+      "size": 500000000
+    }
+  ]
+}
